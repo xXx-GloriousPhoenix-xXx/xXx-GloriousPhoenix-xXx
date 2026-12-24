@@ -20,7 +20,7 @@
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Angular js](https://img.shields.io/badge/angular.js-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Redux](https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
@@ -41,11 +41,69 @@
 ## GitHub Stats
 
 <div align="center">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=xXx-GloriousPhoenix-xXx&layout=compact&theme=radical&hide_border=true&langs_count=8" height='180em' />
-    <img src="https://github-readme-stats.vercel.app/api?username=xXx-GloriousPhoenix-xXx&show_icons=true&theme=radical&hide_border=true" height='180em' />
+    <picture><source media="(prefers-color-scheme: dark)" srcset="media/stats/contributions-dark.svg"><img src="media/stats/contributions-light.svg" alt="Contributions per week over the last 12 months" width="100%"></picture>
+    <picture><source media="(prefers-color-scheme: dark)" srcset="media/stats/languages-dark.svg"><img src="media/stats/languages-light.svg" alt="Languages in my main projects" width="49%"></picture>
+    <picture><source media="(prefers-color-scheme: dark)" srcset="media/stats/weekdays-dark.svg"><img src="media/stats/weekdays-light.svg" alt="Contributions by day of the week" width="49%"></picture>
 </div>
 
-## Featured Project
+## In Development
+
+<div align="center">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="media/stats/art-doomscroll-dark.svg"><img src="media/stats/art-doomscroll-light.svg" alt="art-doomscroll: commits, merged pull requests and release" width="49%"></picture>
+    <picture><source media="(prefers-color-scheme: dark)" srcset="media/stats/petri-illustrator-dark.svg"><img src="media/stats/petri-illustrator-light.svg" alt="petri-illustrator: commits, merged pull requests and release" width="49%"></picture>
+</div>
+
+### <img src="media/art-doomscroll/icon.svg" alt="" width="28" align="top"> art-doomscroll
+
+**Save the art you scroll past, and come back to it**
+
+A browser extension that saves works and artists from art platforms with one key, and a site to browse, search and filter your library.
+
+[Site](https://art-doomscroll.onrender.com) &bull; [Repository](https://github.com/Projects-Work-xXx-GloriousPhoenix-xXx/art-doomscroll) &bull; [Download the extension](https://github.com/Projects-Work-xXx-GloriousPhoenix-xXx/art-doomscroll/releases/latest)
+
+**Progress**
+
+- [x] Extension for Chrome, Edge, Opera, Brave and Firefox
+- [x] Pixiv, X, Danbooru, ArtStation and DeviantArt
+- [x] Import of bookmarks, likes and followed artists
+- [x] Queue mode: go through the saved works one by one
+- [x] Duplicates found and merged across platforms
+- [ ] Listings in the browsers' extension stores
+- [ ] Android app
+- [ ] More platforms
+
+**Tech**
+
+![.NET](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-0db7ed?style=for-the-badge&logo=docker&logoColor=white)
+
+### petri-illustrator
+
+**A desktop editor and simulator for Petri nets**
+
+Draw a net, play the token game or run a timed stochastic simulation with statistics. Early development: it can be built from source, nothing is released yet.
+
+[Repository](https://github.com/Projects-Work-xXx-GloriousPhoenix-xXx/petri-illustrator)
+
+**Progress**
+
+- [x] Net editor with Petri objects and templates
+- [x] Token game and stochastic simulation
+- [x] Inhibitor, information, holding and dynamic-priority arcs
+- [x] PNML files, compatible with PetriObjModelPaint
+- [x] Export to SVG and PNG
+- [x] MCP server, so AI assistants can work on the open net
+- [ ] First release
+
+**Tech**
+
+![Rust](https://img.shields.io/badge/Rust-CE422B?style=for-the-badge&logo=rust&logoColor=white)
+![egui](https://img.shields.io/badge/GUI-egui-3b82f6?style=for-the-badge)
+
+## Other Projects
 
 ### ZvitPlus
 
@@ -115,10 +173,6 @@ Screenshots:
     <img src="media/wallet/AddCard.png" width="250">
     <img src="media/wallet/Buy.png" width="250">
 </p>
-
-## Activity Graph
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=xXx-GloriousPhoenix-xXx&bg_color=0d1117&color=ffffff&line=ff5500&point=ff9500&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 ## Currently Learning
 
