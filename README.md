@@ -80,23 +80,26 @@ A browser extension that saves works and artists from art platforms with one key
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-0db7ed?style=for-the-badge&logo=docker&logoColor=white)
 
-### petri-illustrator
+### <img src="media/petri-illustrator/icon.svg" alt="" width="28" align="top"> petri-illustrator
 
 **A desktop editor and simulator for Petri nets**
 
-Draw a net, play the token game or run a timed stochastic simulation with statistics. Early development: it can be built from source, nothing is released yet.
+Draw a net, play the token game or run a timed stochastic simulation with statistics. Version 1.0 is out for Windows, macOS and Linux, with nothing to install.
 
-[Repository](https://github.com/Projects-Work-xXx-GloriousPhoenix-xXx/petri-illustrator)
+[Download](https://github.com/Projects-Work-xXx-GloriousPhoenix-xXx/petri-illustrator/releases/latest) &bull; [Repository](https://github.com/Projects-Work-xXx-GloriousPhoenix-xXx/petri-illustrator) &bull; [Library of models](https://projects-work-xxx-gloriousphoenix-xxx.github.io/petri-illustrator/)
 
 **Progress**
 
 - [x] Net editor with Petri objects and templates
-- [x] Token game and stochastic simulation
+- [x] Token game, stochastic simulation and reachability tree
 - [x] Inhibitor, information, holding and dynamic-priority arcs
+- [x] Coloured tokens
 - [x] PNML files, compatible with PetriObjModelPaint
 - [x] Export to SVG and PNG
 - [x] MCP server, so AI assistants can work on the open net
-- [ ] First release
+- [x] Interface in 11 languages
+- [x] First release
+- [ ] More solved tasks in the library of models
 
 **Tech**
 
