@@ -116,13 +116,20 @@ def row(x, y, width, height, color):
             f'v{height - 2 * r:.1f}q0 {r:.1f} {-r:.1f} {r:.1f}h{-(width - r):.1f}z"/>')
 
 
-def svg(width, height, title, parts, t):
+def half(height, title, parts, t, side):
+    """A card of half the width. Two of them with nothing between make up the width of the wide
+    one: the gap is inside the picture, 4 of 420 at the inner edge of each."""
+    return svg(420, height, title, parts, t, left=4 if side == "right" else 0, card=416)
+
+
+def svg(width, height, title, parts, t, left=0, card=None):
     return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
             f'viewBox="0 0 {width} {height}" role="img" '
             f'font-family="system-ui,-apple-system,\'Segoe UI\',sans-serif">'
             f'<title>{escape(title)}</title>'
-            f'<rect x=".5" y=".5" width="{width - 1}" height="{height - 1}" rx="12" '
-            f'fill="{t["bg"]}" stroke="{t["border"]}"/>' + "".join(parts) + "</svg>\n")
+            f'<g transform="translate({left})">'
+            f'<rect x=".5" y=".5" width="{(card or width) - 1}" height="{height - 1}" rx="12" '
+            f'fill="{t["bg"]}" stroke="{t["border"]}"/>' + "".join(parts) + "</g></svg>\n")
 
 
 def round_up(value):
@@ -182,7 +189,7 @@ def languages(data, t):
                   row(116, y, max(4, 220 * share / data[0][1]), 16, t["bar"]),
                   text(124 + max(4, 220 * share / data[0][1]), y + 13,
                        f"{share:.0%}" if share >= .01 else "<1%", 13, t["soft"])]
-    return svg(412, 278, "Languages: " + ", ".join(f"{n} {s:.0%}" for n, s in data), parts, t)
+    return half(278, "Languages: " + ", ".join(f"{n} {s:.0%}" for n, s in data), parts, t, "left")
 
 
 def weekdays(data, t):
@@ -201,11 +208,11 @@ def weekdays(data, t):
             parts.append(column(middle - 12, 236, 24, max(2, height), t["bar"]))
         parts += [text(middle, 228 - height, f"{count:,}", 13, t["ink"], anchor="middle"),
                   text(middle, 257, names[i], 13, t["soft"], anchor="middle")]
-    return svg(412, 278, "Contributions by day of the week: " +
-               ", ".join(f"{n} {c}" for n, c in zip(names, totals)), parts, t)
+    return half(278, "Contributions by day of the week: " +
+               ", ".join(f"{n} {c}" for n, c in zip(names, totals)), parts, t, "right")
 
 
-def project(data, t):
+def project(data, t, side):
     parts = [text(24, 38, data["name"], 16, t["ink"], 600)]
     for i, (value, label) in enumerate([(f"{data['commits']:,}", "commits"),
                                         (f"{data['pulls']:,}", "merged PRs"),
@@ -228,8 +235,8 @@ def project(data, t):
     parts += [text(24, base + 21, f"{first:%b} {first.day}", 13, t["soft"]),
               text(206, base + 21, "commits per day", 13, t["soft"], anchor="middle"),
               text(388, base + 21, f"{last:%b} {last.day}", 13, t["soft"], anchor="end")]
-    return svg(412, 246, f"{data['name']}: {data['commits']} commits, {data['pulls']} merged pull "
-                         f"requests, release: {data['release']}", parts, t)
+    return half(246, f"{data['name']}: {data['commits']} commits, {data['pulls']} merged pull "
+                         f"requests, release: {data['release']}", parts, t, side)
 
 
 def main():
@@ -242,8 +249,8 @@ def main():
         files[f"contributions-{theme}.svg"] = contributions(calendar, t)
         files[f"languages-{theme}.svg"] = languages(langs, t)
         files[f"weekdays-{theme}.svg"] = weekdays(calendar, t)
-        for data in projects:
-            files[f"{data['name']}-{theme}.svg"] = project(data, t)
+        for i, data in enumerate(projects):
+            files[f"{data['name']}-{theme}.svg"] = project(data, t, ("left", "right")[i % 2])
     OUT.mkdir(parents=True, exist_ok=True)
     for name, content in files.items():
         (OUT / name).write_text(content, encoding="utf-8", newline="\n")

@@ -42,15 +42,13 @@
 
 <div align="center">
     <picture><source media="(prefers-color-scheme: dark)" srcset="media/stats/contributions-dark.svg"><img src="media/stats/contributions-light.svg" alt="Contributions per week over the last 12 months" width="100%"></picture>
-    <picture><source media="(prefers-color-scheme: dark)" srcset="media/stats/languages-dark.svg"><img src="media/stats/languages-light.svg" alt="Languages in my main projects" width="49%"></picture>
-    <picture><source media="(prefers-color-scheme: dark)" srcset="media/stats/weekdays-dark.svg"><img src="media/stats/weekdays-light.svg" alt="Contributions by day of the week" width="49%"></picture>
+    <picture><source media="(prefers-color-scheme: dark)" srcset="media/stats/languages-dark.svg"><img src="media/stats/languages-light.svg" alt="Languages in my main projects" width="50%"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="media/stats/weekdays-dark.svg"><img src="media/stats/weekdays-light.svg" alt="Contributions by day of the week" width="50%"></picture>
 </div>
 
 ## In Development
 
 <div align="center">
-    <picture><source media="(prefers-color-scheme: dark)" srcset="media/stats/art-doomscroll-dark.svg"><img src="media/stats/art-doomscroll-light.svg" alt="art-doomscroll: commits, merged pull requests and release" width="49%"></picture>
-    <picture><source media="(prefers-color-scheme: dark)" srcset="media/stats/petri-illustrator-dark.svg"><img src="media/stats/petri-illustrator-light.svg" alt="petri-illustrator: commits, merged pull requests and release" width="49%"></picture>
+    <picture><source media="(prefers-color-scheme: dark)" srcset="media/stats/art-doomscroll-dark.svg"><img src="media/stats/art-doomscroll-light.svg" alt="art-doomscroll: commits, merged pull requests and release" width="50%"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="media/stats/petri-illustrator-dark.svg"><img src="media/stats/petri-illustrator-light.svg" alt="petri-illustrator: commits, merged pull requests and release" width="50%"></picture>
 </div>
 
 ### <img src="media/art-doomscroll/icon.svg" alt="" width="28" align="top"> art-doomscroll
