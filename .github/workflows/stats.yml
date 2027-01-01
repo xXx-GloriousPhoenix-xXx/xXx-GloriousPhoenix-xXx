@@ -1,9 +1,10 @@
-# Redraws the charts of the README once a day and commits them if they changed.
+# Redraws the charts of the README every hour and publishes them as the branch `charts`.
+# That branch is one commit, replaced each time, so the charts add nothing to the history of main.
 name: Stats
 
 on:
   schedule:
-    - cron: "17 3 * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -24,12 +25,12 @@ jobs:
       - run: python3 .github/scripts/stats.py
         env:
           GITHUB_TOKEN: ${{ github.token }}
-      - name: Commit the charts
+      - name: Publish the charts
         run: |
-          git add media/stats
-          git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Update charts"
-          git pull --rebase
-          git push
+          git switch --orphan charts
+          git add --force --all charts
+          git mv charts/*.svg .
+          git commit --quiet -m "Charts"
+          git push --force origin charts

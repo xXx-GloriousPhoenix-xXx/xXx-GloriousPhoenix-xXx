@@ -1,4 +1,6 @@
-"""Draws the charts of the profile README into media/stats (light and dark SVG).
+"""Draws the charts of the profile README into charts/ (light and dark SVG).
+
+The Stats workflow publishes that folder as the branch `charts`, which the README links to.
 
 Needs only Python and GITHUB_TOKEN. If GitHub's API fails, nothing is written, so the last
 good charts stay in the README.
@@ -18,7 +20,7 @@ IN_PROGRESS = [(WORK, "art-doomscroll"), (WORK, "petri-illustrator")]
 # generated HTML, which would hide the code written by hand.
 LANGUAGE_REPOS = IN_PROGRESS + [("University-Work-xXx-GloriousPhoenix-xXx", "zvit-plus")]
 DAYS = 42
-OUT = pathlib.Path(__file__).resolve().parents[2] / "media" / "stats"
+OUT = pathlib.Path(__file__).resolve().parents[2] / "charts"
 
 THEMES = {
     "light": dict(bg="#ffffff", border="#e2e2e2", ink="#191919", soft="#666666",
